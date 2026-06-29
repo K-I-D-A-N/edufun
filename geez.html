@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ge'ez Numbers Matching</title>
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/geez.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="logo"><a href="index.html">EduFun</a></div>
+        <div class="nav-links">
+            <a href="quiz.html">Quiz</a>
+            <a href="match.html">Match</a>
+            <a href="puzzle.html">Puzzles</a>
+            <a href="hohay_sounds.html">Hoheyates</a>
+            <a href="geez.html" class="active">Geez</a>
+            <a href="amharic_build.html">Amharic</a>
+            <a href="videos.html">Videos</a>
+        </div>
+    </nav>
+    <div class="container">
+    <h1>Match Ge'ez Numbers with Arabic Numbers</h1>
+
+    <!-- Mute button -->
+    <button id="muteBtn">🔊 ድምፅ በርቷል</button>
+
+    <!-- Feedback message -->
+    <div id="message" style="height: 30px;"></div>
+
+    <!-- Matching game -->
+    <div class="matching-game">
+        <div class="numbers" id="geez-column"></div>
+        <div class="numbers" id="arabic-column"></div>
+    </div>
+
+    <p id="score">Score: 0</p>
+    <div class="controls">
+        <button id="prevBtn"class="btn">Previous Question</button>
+        <button id="nextBtn"class="btn">Next Question</button>
+    </div>
+    </div>
+    <div class="footer-actions">
+        <a href="index.html" class="back-home-btn"> Back to Home</a>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-card">
+                <p>© 2024 EduFun Kids Learning Zone | Educational games for curious young learners</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/geez.js"></script>
+</body>
+</html>

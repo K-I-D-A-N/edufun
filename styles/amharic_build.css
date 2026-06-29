@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+    color: var(--text);
+}
+
+.container {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Header */
+header h1 {
+    font-size: 3rem;
+    color: #ff5722;
+    text-shadow: 2px 2px #ffd600;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 1.5rem;
+    color: #4caf50;
+    margin-bottom: 50px;
+}
+.hohay-box{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.start-text{
+    margin:0;
+    font-size:18px;
+    color:var(--accent);
+    font-weight:700;
+    letter-spacing:0.4px;
+}
+
+.clickable-hohay{
+    cursor:pointer;
+    background:linear-gradient(180deg,#ffffff,#fbfbfb);
+    padding:8px 22px;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    font-size:40px;
+    line-height:1;
+    min-width:72px;
+}
+
+/* Input box */
+.input-area{
+    display:flex;
+    gap:12px;
+    justify-content:center;
+    align-items:center;
+    margin-top:14px;
+    width:100%;
+}
+
+#userInput{
+    padding:14px 18px;
+    border-radius:14px;
+    border:1px solid #03a9f4;
+    background: #e3f2fd;
+    color: #06283D;
+    min-width:260px;
+    max-width:420px;
+    width:60%;
+    font-size:18px;
+    box-shadow:0 6px 16px rgba(31,41,55,0.03);
+}
+
+/* Ensure footer sits lower on the page so Back-to-Home isn't immediately above it */
+.site-footer{
+    margin-top: 80px;
+}
+
+/* Submit button (reverted to original blue) */
+#submitBtn {
+    background: linear-gradient(45deg, #03a9f4, #00bcd4);
+    color: #ffffff;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-weight: 800;
+    box-shadow: 0 8px 20px rgba(3,169,244,0.14);
+}
+
+/* Fidels (big letter) color reverted to blue */
+.clickable-hohay, #hohay {
+    color: #03a9f4;
+}
+
+.feedback{
+    margin-top:12px;
+    color:var(--muted);
+    font-size:15px;
+}
+.score-box {
+    font-size: 1.5rem;
+    color: #ff5722;
+    margin-top: 5px;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    width: 350px;
+    margin: 20px auto;
+}
+.navigation .btn {
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+#prevBtn {
+    background: linear-gradient(45deg, #03a9f4, #00bcd4);
+}
+#prevBtn:hover {
+    background: linear-gradient(45deg, #81d4fa, #29b6f6);
+    transform: scale(1.05) rotate(-2deg);
+}
+#nextBtn {
+    background: linear-gradient(45deg, #ff4081, #f50057);
+}
+#nextBtn:hover {
+    background: linear-gradient(45deg, #ff80ab, #ff1744);
+    transform: scale(1.05) rotate(-2deg);
+}
+
+/* Footer home button after game */
+.home-btn {
+    display: inline-block;
+    padding: 15px 35px;
+    margin-top: 20px;
+    font-size: 1.3rem;
+    background-color: #03a9f4;
+    color: white;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.home-btn:hover {
+    background-color: #00bcd4;
+    transform: scale(1.05) rotate(-2deg);
+}
+
+/* Congratulations card */
+.congrats {
+    background-color: #ffeb3b;
+    color: #ff5722;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 4px 4px 20px rgba(0,0,0,0.3);
+    font-size: 1.5rem;
+    animation: pop 0.5s ease-out;
+}
+@keyframes pop {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+/* Decorate Back to Home button */
+footer .btn,
+.home-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: linear-gradient(45deg, #03a9f4, #00bcd4); /* nice gradient */
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 15px;
+    text-decoration: none;
+    box-shadow: 3px 3px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    margin-top: 20px; /* some spacing from card */
+}
+
+/* Hover effect */
+footer .btn:hover,
+.home-btn:hover {
+    background: linear-gradient(45deg, #00bcd4, #03a9f4);
+    transform: scale(1.1) rotate(-2deg);
+    box-shadow: 5px 5px 20px rgba(0,0,0,0.4);
+}
+#playAgainBtn {
+    background-color: #8B4513; /* brown */
+    color: white;
+    padding: 15px 30px;
+    border-radius: 15px;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+#playAgainBtn:hover {
+    background-color: #A0522D; /* slightly lighter brown on hover */
+    transform: scale(1.05);
+}
+#muteBtn {
+  padding: 8px 15px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #03a9f4;
+  color: white;
+}
